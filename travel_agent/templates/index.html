@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <title>Flask 웹 챗봇</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v={{ STATIC_VERSION }}">
+</head>
+<body>
+  <main class="container">
+    <section class="chat-card">
+      <header class="chat-header">
+        <div class="title-block">
+          <h1>Flask 웹 챗봇</h1>
+          <p class="subtitle">Azure OpenAI · <span class="dot"></span> Markdown 지원</p>
+        </div>
+        <button id="resetBtn" class="ghost-btn">대화 초기화</button>
+      </header>
+
+      <div id="messages" class="messages">
+        <!-- 초기 안내 말풍선 -->
+        <div class="bubble bot">
+          <div class="md">
+            <p><code>quit</code> 입력 시 종료됩니다.</p>
+          </div>
+        </div>
+      </div>
+
+      <footer class="input-bar">
+        <input id="userInput" type="text" placeholder="메시지를 입력하고 Enter…" />
+        <button id="sendBtn" class="primary-btn">보내기</button>
+      </footer>
+    </section>
+  </main>
+
+  <script src="{{ url_for('static', filename='js/app.js') }}?v={{ STATIC_VERSION }}"></script>
+</body>
+</html>

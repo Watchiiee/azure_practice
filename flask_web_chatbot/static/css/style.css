@@ -1,0 +1,19 @@
+html,body{
+  font-family:system-ui,-apple-system,Segoe UI,Roboto,Apple SD Gothic Neo,Noto Sans KR,sans-serif;
+  margin:0;padding:0;background:#f6f8fb
+}
+.wrap{max-width:840px;margin:40px auto;padding:0 16px}
+.card{background:#fff;border-radius:16px;box-shadow:0 6px 24px rgba(0,0,0,.08);overflow:hidden}
+.header{padding:20px 24px;border-bottom:1px solid #eee;display:flex;align-items:center;gap:8px}
+.header h1{font-size:18px;margin:0}
+.chat{height:56vh;overflow:auto;padding:16px}
+.msg{max-width:70%;margin:8px 0;padding:12px 14px;border-radius:12px;line-height:1.45;word-break:break-word;white-space:pre-wrap}
+.user{margin-left:auto;background:#0057ff;color:#fff;border-bottom-right-radius:4px}
+.bot{margin-right:auto;background:#f1f4f9;border-bottom-left-radius:4px}
+.inputbar{display:flex;gap:8px;padding:12px;border-top:1px solid #eee;background:#fafbff}
+input{font-size:15px;padding:12px;border:1px solid #dfe3ea;border-radius:12px;flex:1;outline:none}
+button{padding:12px 16px;border:0;border-radius:12px;background:#111;color:#fff;cursor:pointer}
+button:disabled{background:#888}
+.small{font-size:12px;color:#6b7280;margin-top:8px}
+.hint{font-size:13px;color:#374151;margin-bottom:8px}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#f9fafb;border-radius:8px;padding:8px 10px}

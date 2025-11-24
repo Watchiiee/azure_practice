@@ -1,0 +1,11 @@
+langchain-core 
+langchain-azure-ai 
+langchain_community
+langchain-openai
+pypdf 
+faiss-cpu 
+python-dotenv
+azure-identity
+flask
+werkzeug
+email-validator

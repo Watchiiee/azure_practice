@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <title>PDF 분석 AI 시스템</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v={{ STATIC_VERSION }}">
+</head>
+<body>
+  <main class="container">
+    <!-- 메인 헤더 -->
+    <header class="main-header">
+      <h1>PDF 분석 AI 시스템</h1>
+      <p class="main-subtitle">Azure AI 기반 지능형 PDF 문서 분석 서비스</p>
+    </header>
+
+    <!-- PDF 업로드 메인 섹션 -->
+    <section class="upload-main-section">
+      <div class="upload-container">
+        <div class="upload-area" id="uploadArea">
+          <input type="file" id="fileInput" multiple accept=".pdf" style="display: none;">
+          
+          <!-- 문서 아이콘들 -->
+          <div class="document-icons">
+            <div class="icon-pdf">📄</div>
+            <div class="icon-chart">📊</div>
+            <div class="icon-doc">📋</div>
+          </div>
+          
+          <!-- 파일 선택 버튼 -->
+          <button class="file-select-btn" id="fileSelectBtn">
+            <span class="btn-icon">📁</span>
+            <span class="btn-text">파일 선택</span>
+            <span class="btn-arrow">▼</span>
+          </button>
+          
+          <!-- 드래그 앤 드롭 텍스트 -->
+          <p class="drag-text">또는 파일을 여기로 끌어 놓으세요</p>
+        </div>
+        
+        <!-- 선택된 파일 목록 -->
+        <div id="fileList" class="file-list"></div>
+        
+        <!-- 업로드 버튼 -->
+        <button id="uploadBtn" class="upload-btn" disabled>
+          <span class="btn-icon">🚀</span>
+          PDF 업로드 및 분석 시작
+        </button>
+      </div>
+    </section>
+
+    <!-- 기능 설명 섹션 -->
+    <section class="features-section">
+      <div class="features-grid">
+        <div class="feature-description">
+          <h3>AI 기반 PDF 분석</h3>
+          <p>Azure AI를 활용한 고급 PDF 문서 분석 서비스입니다. 대용량 PDF 파일을 업로드하고 AI와 대화하며 필요한 정보를 빠르게 찾아보세요. 이메일로 분석 결과를 받아보실 수 있습니다.</p>
+        </div>
+        <div class="feature-list">
+          <div class="feature-item">
+            <span class="check-icon">✓</span>
+            <span>소프트웨어 설치 없이 모든 기기에서 작업 가능</span>
+          </div>
+          <div class="feature-item">
+            <span class="check-icon">✓</span>
+            <span>AI 기반 지능형 문서 요약 및 질의응답</span>
+          </div>
+          <div class="feature-item">
+            <span class="check-icon">✓</span>
+            <span>이메일로 분석 결과 전송 가능</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 채팅 섹션 -->
+    <section class="chat-section">
+      <div class="chat-header">
+        <h3>💬 AI와 대화하기</h3>
+        <button id="resetBtn" class="ghost-btn">대화 초기화</button>
+      </div>
+
+      <!-- 이메일 전송 섹션 -->
+      <div class="email-section">
+        <div class="email-form">
+          <input type="email" id="emailInput" placeholder="이메일 주소를 입력하세요" />
+          <button id="sendEmailBtn" class="email-btn" disabled>📧 이메일 전송</button>
+        </div>
+      </div>
+
+      <div id="messages" class="messages">
+        <!-- 초기 안내 말풍선 -->
+        <div class="bubble bot">
+          <div class="md">
+            <p>안녕하세요! PDF 분석 AI 시스템입니다.</p>
+            <p>1. 위에서 PDF 파일을 업로드하세요</p>
+            <p>2. 아래에서 질문을 입력하세요</p>
+            <p>3. 필요시 이메일로 결과를 받으세요</p>
+          </div>
+        </div>
+      </div>
+
+      <footer class="input-bar">
+        <input id="userInput" type="text" placeholder="PDF에 대해 질문하세요..." />
+        <button id="sendBtn" class="primary-btn">보내기</button>
+      </footer>
+    </section>
+  </main>
+
+  <script src="{{ url_for('static', filename='js/app.js') }}?v={{ STATIC_VERSION }}"></script>
+</body>
+</html>

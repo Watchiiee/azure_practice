@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <title>장애 상담 챗봇</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- 정적 CSS -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v={{ STATIC_VERSION }}">
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="header">
+        <h1>장애 상담 챗봇</h1>
+      </div>
+      <div class="chat" id="chat"></div>
+      <div class="inputbar">
+        <input type="text" id="msg" placeholder="메시지를 입력하세요. 예: 이메일: help@example.com, 내용: 접속 불가">
+        <button id="send">전송</button>
+      </div>
+    </div>
+    <p class="small">
+      • 상담 중 이메일과 문제 설명을 입력하면 접수증이 자동 발급됩니다.<br>
+    </p>
+    <div class="hint">
+      예시 입력 <span class="mono">"이메일: help@example.com, 내용: TV가 작동하지 않습니다."</span>
+    </div>
+  </div>
+
+  <!-- 정적 JS -->
+  <script src="{{ url_for('static', filename='js/app.js') }}?v={{ STATIC_VERSION }}"></script>
+</body>
+</html>
